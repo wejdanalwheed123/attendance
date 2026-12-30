@@ -111,6 +111,61 @@
     #printAllContainer table.entries-table tbody tr:nth-child(even) td{background:#F0F4F0 !important;}
     #printAllContainer .month-group-head h2{color:#1F4E42;}
   }
+
+  /* ---- مخرجات نهاية الشهر ---- */
+  #outStage{display:none;position:fixed;left:0;top:0;width:794px;z-index:100000;background:#fff;direction:rtl}
+  #outToast{position:fixed;bottom:20px;left:16px;right:16px;margin:auto;max-width:340px;z-index:100002;background:#1F4E42;color:#fff;border-radius:12px;padding:12px 14px;text-align:center;font-weight:700;display:none;font-size:13px}
+  #outModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9000;align-items:center;justify-content:center;padding:16px}
+  .om-box{background:#fff;border-radius:16px;padding:16px;width:100%;max-width:420px;max-height:92vh;overflow:auto}
+  .om-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:15px} .om-h button{border:none;background:#eee;border-radius:8px;padding:4px 10px;font-size:14px;cursor:pointer}
+  .om-info{font-size:12.5px;color:#555;margin-bottom:10px}
+  .om-b{display:block;width:100%;text-align:right;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer}
+  .om-b small{display:block;font-weight:500;font-size:11.5px;color:#666;margin-top:2px}
+  .osheet{width:794px;height:1123px;position:relative;overflow:hidden;box-sizing:border-box;direction:rtl;font-family:'Tajawal',sans-serif;display:flex;flex-direction:column;--fs:13px;--cols:1}
+  .board{padding:34px 36px 26px}
+  .bp{background:linear-gradient(160deg,#FFF3D6,#E3F3FF 60%,#FDE7F0);color:#222}
+  .bm{background:linear-gradient(160deg,#0C1733,#1B2E63);color:#fff}
+  .btop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .btop img{height:58px;background:#fff;border-radius:10px;padding:4px}
+  .bsch{text-align:right} .bsch b{display:block;font-size:15px} .bsch span{font-size:11px;opacity:.8;direction:ltr;display:block;text-align:right}
+  .bhead{text-align:center;margin:10px 0 14px}
+  .stars{letter-spacing:8px;font-size:20px;color:#F3A712}
+  .bhead h1{margin:0;font-size:50px;font-weight:900;line-height:1.15}
+  .bp h1{color:#E4572E} .bm h1{color:#E7C873}
+  .bhead h2{margin:2px 0 6px;font-size:24px;font-weight:700;direction:ltr;opacity:.85}
+  .bhead p{margin:0;font-size:15px;font-weight:700} .bhead p span{font-size:12px;font-weight:500;direction:ltr;display:inline-block;opacity:.85}
+  .bgrid{flex:1;min-height:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:max-content;gap:12px;align-content:start}
+  .bcard{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.08);align-self:start}
+  .bm .bcard{background:rgba(255,255,255,.07);border:1px solid rgba(231,200,115,.5);box-shadow:none}
+  .bch{background:var(--c);color:#fff;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:calc(var(--fs)*1.1);gap:6px}
+  .bch .en{font-size:calc(var(--fs)*.85);font-weight:700;direction:ltr;white-space:nowrap}
+  .bnames{padding:8px 12px;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:14px;align-content:start}
+  .bn{margin-bottom:calc(var(--fs)*.45);min-width:0}
+  .bn b{display:block;font-size:var(--fs);font-weight:800;color:#222}
+  .bn i{display:block;font-style:normal;font-size:calc(var(--fs)*.78);color:#666;direction:ltr;text-align:right}
+  .bn.none{text-align:center;color:#999}
+  .bm .bn b{color:#fff} .bm .bn i{color:#E7C873}
+  .bfoot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px;padding-top:8px;border-top:2px solid rgba(128,128,128,.35);font-size:11.5px;font-weight:700;text-align:center;gap:8px}
+  .bfoot span{font-size:9.5px;font-weight:500;direction:ltr;display:inline-block;opacity:.8}
+  .bfoot .mot{color:#E4572E;font-size:13px} .bm .bfoot .mot{color:#E7C873}
+  .file,.freq{padding:34px 44px 24px;background:#fff;color:#1d2a24}
+  .fhead{display:flex;align-items:center;gap:14px} .fhead img{height:60px} .fhead b{display:block;font-size:17px;color:#1F4E42} .fhead span{font-size:12px;color:#666}
+  .frule{height:3px;background:linear-gradient(90deg,#1F4E42,#C98A3B);margin:8px 0 14px}
+  .file h1,.freq h1{text-align:center;font-size:26px;margin:4px 0;color:#1F4E42;font-weight:900}
+  .fsub{text-align:center;font-size:13px;color:#555;margin-bottom:10px}
+  .fstat{display:flex;justify-content:center;gap:24px;font-size:13px;margin-bottom:10px} .fstat span{background:#EEF4F1;border-radius:999px;padding:4px 14px}
+  .fbody{flex:1;min-height:0;overflow:hidden}
+  .fcls{margin-bottom:calc(var(--fs)*.6)}
+  .fch{background:var(--c);color:#fff;font-weight:800;font-size:calc(var(--fs)*1.05);padding:3px 10px;border-radius:6px}
+  .fnames{display:grid;grid-template-columns:repeat(3,1fr);gap:1px 12px;font-size:var(--fs);padding:4px 6px;line-height:1.55}
+  .fsign{display:flex;justify-content:space-around;margin-top:14px;text-align:center;font-size:13px} .fsign i{display:block;width:150px;border-bottom:1.5px solid #555;margin:30px auto 0}
+  .ffoot{text-align:center;margin-top:12px;padding-top:8px;border-top:2px solid #1F4E42;font-size:13px;font-weight:700;color:#1F4E42}
+  .fnone{text-align:center;padding:60px 0;font-size:20px;color:#777;flex:1}
+  .legend{display:flex;justify-content:center;gap:10px;font-size:12px;margin-bottom:10px} .legend span{padding:3px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.1)}
+  .ftwo{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;min-height:0;align-items:start;align-content:start}
+  .ftb{width:100%;border-collapse:collapse;font-size:11.5px} .ftb th{background:#1F4E42;color:#fff;padding:6px 4px;font-size:11px} .ftb td{border:1px solid #d9d9d9;padding:3px 6px;height:26px} .ftb td.c{text-align:center}
+  .ftotal{text-align:center;font-size:15px;margin-top:8px}
+  @media print{#outStage,#outModal,#outToast{display:none !important}}
 </style>
 </head>
 <body>
@@ -160,6 +215,8 @@
 </div>
 
 <div id="printAllContainer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 
 <script>
 const STORE_KEY = 'attendance-absences-v1';
@@ -196,7 +253,7 @@ function formatDate(iso){
 function monthKey(iso){ const d = new Date(iso); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'); }
 function monthLabel(iso){ const d = new Date(iso); return d.toLocaleDateString('ar-SA-u-ca-gregory', {month:'long', year:'numeric'}); }
 
-const NAME_FIXES={"مالك محمد ضاحي العنزي": "ملاك محمد ضاحي العنزي", "النا مشوح مانع العنزي": "لانا مشوح مانع العنزي", "النا مهنا عبدالرزاق العنزي": "لانا مهنا عبدالرزاق العنزي"};
+const NAME_FIXES={"غال عمر محمد العنزي": "غلا عمر محمد العنزي", "مالذ محمود مضحي العنزي": "ملاذ محمود مضحي العنزي", "مالك محمد ضاحي العنزي": "ملاك محمد ضاحي العنزي", "النا مشوح مانع العنزي": "لانا مشوح مانع العنزي", "النا مهنا عبدالرزاق العنزي": "لانا مهنا عبدالرزاق العنزي"};
 function fixNames(o){ let ch=false; (function w(x){ if(Array.isArray(x)){ x.forEach((v,i)=>{ if(typeof v==='string'){ if(NAME_FIXES[v]){x[i]=NAME_FIXES[v];ch=true;} } else if(v&&typeof v==='object') w(v); }); } else if(x&&typeof x==='object'){ Object.keys(x).forEach(k=>{ const v=x[k]; if(typeof v==='string'){ if(NAME_FIXES[v]){x[k]=NAME_FIXES[v];ch=true;} } else if(v&&typeof v==='object') w(v); }); } })(o); return ch; }
 function loadData(){
   try{
@@ -207,6 +264,8 @@ function loadData(){
       DATA.roster = parsed.roster || JSON.parse(JSON.stringify(DEFAULT_ROSTER));
       if(fixNames(DATA)) { try{ localStorage.setItem(STORE_KEY, JSON.stringify(DATA)); }catch(e){} }
       const REMOVED_STUDENTS = ["الريم فهد ناصر الصنيدح", "درة فهد ناصر الصنيدح"];
+      const ROSTER_ADDS = {"هنا وائل محمد عوض":"الصف الثالث الابتدائي","زينة وائل محمد عوض":"الصف السادس الابتدائي","الماسة عبداللطيف صالح الصالح":"الصف الثاني المتوسط","سلمى وائل محمد عوض":"الصف الثالث المتوسط","دانة فهد الحربي":"الصف الأول الثانوي"};
+      if(!DATA.rosterV2){ Object.keys(ROSTER_ADDS).forEach(n=>{ const c=ROSTER_ADDS[n]; DATA.roster[c]=DATA.roster[c]||[]; if(!Object.values(DATA.roster).some(a=>a.includes(n))) DATA.roster[c].push(n); }); DATA.rosterV2=true; try{ localStorage.setItem(STORE_KEY, JSON.stringify(DATA)); }catch(e){} }
       Object.keys(DATA.roster||{}).forEach(c=>{ DATA.roster[c] = (DATA.roster[c]||[]).filter(n=> !REMOVED_STUDENTS.includes(n)); });
     }
   }catch(e){}
@@ -698,6 +757,7 @@ function render(){
         <div class="month-group-head" onclick="toggleMonth('${mk}')" style="cursor:pointer;">
           <h2><span class="chev ${isOpen?'open':''}">▶</span> 🗓️ ${monthLabel(groupDays[0].date)} <span style="font-weight:400; color:var(--ink-soft); font-size:12px;">(${groupDays.length} يوم)</span></h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;" onclick="event.stopPropagation();">
+            <button class="btn btn-primary" onclick="openOut('${mk}')">🎨 مخرجات نهاية الشهر</button>
             <button class="btn btn-ghost" onclick="printMonth('${mk}')">🖨️ طباعة الشهر كامل</button>
             <button class="btn btn-ghost" onclick="printMonthTally('${mk}')">🖨️ طباعة حصر الشهر PDF</button>
             <button class="btn btn-ghost" onclick="exportMonthTally('${mk}')">🔗 ملف ربط بالملف الإرشادي</button>
@@ -780,6 +840,254 @@ function printMonthTally(mk){
     ${disciplinedHtml}`;
   printSingleBlock(html, 'تقرير حصر الغياب الشهري — '+monthLabel(days[0].date));
 }
+
+/* ================= مخرجات نهاية الشهر ================= */
+const OUT_N2E = {"لي تشي تشانغ": "Lee Chi Zhang", "أريج منصور حمود العنزي": "Areej Mansour Hamoud Al-Anazi", "العنود سلطان فراج السبيعي": "Alanoud Sultan Faraj Al-Subaie", "العنود معيذر عبدالله القحطاني": "Alanoud Muaither Abdullah Al-Qahtani", "الهنوف مشاري حمد الدوسري": "Alhanouf Mishari Hamad Al-Dosari", "الين متعب عبدالله العنزي": "Aleen Mutaib Abdullah Al-Anazi", "توق متعب خالد العنزي": "Touq Mutaib Khalid Al-Anazi", "دانة عبدالاله منور السلمي": "Danah Abdulilah Munawwar Al-Sulami", "دانة ماجد الدوسري": "Danah Majed Al-Dosari", "مسك صالح راشد العنزي": "Misk Saleh Rashed Al-Anazi", "ملاك محمد ضاحي العنزي": "Malak Mohammed Dahi Al-Anazi", "ميار ندى عمير الشمري": "Mayar Nada Omair Al-Shammari", "هناي سعد سلمان العنزي": "Hanai Saad Salman Al-Anazi", "اثير عبدالكريم عويد المطيري": "Atheer Abdulkarim Owaid Al-Mutairi", "الجوهرة ماجد حمد الدوسري": "Aljawharah Majed Hamad Al-Dosari", "العنود فيصل عبدالعزيز الغامدي": "Alanoud Faisal Abdulaziz Al-Ghamdi", "الهنوف احمد مسفر الغبيوي": "Alhanouf Ahmed Musfer Al-Ghubaiwi", "جود احمد هجاج محمد": "Jood Ahmed Hajjaj Mohammed", "ريما بندر رواف العنزي": "Reema Bandar Rawaf Al-Anazi", "غرام سامي سعد سفر الغامدي": "Gharam Sami Saad Safar Al-Ghamdi", "غزل عمر محمد العنزي": "Ghazal Omar Mohammed Al-Anazi", "في عبدالله مضحي الشهري": "Fay Abdullah Madhhi Al-Shehri", "لانا مشوح مانع العنزي": "Lana Mashouh Mane Al-Anazi", "لينا طارق عقيل الزهراني": "Lina Tariq Aqeel Al-Zahrani", "ميليا طالل سعد القحطاني": "Milia Talal Saad Al-Qahtani", "هناي محمد ركيان العنزي": "Hanai Mohammed Rukayan Al-Anazi", "هنوف ناصر محمد الشهري": "Hanouf Nasser Mohammed Al-Shehri", "حنين عبدالله ربيع العنزي": "Haneen Abdullah Rabie Al-Anazi", "خزامى عبدالرحمن علي الخطيب": "Khuzama Abdulrahman Ali Al-Khatib", "دالي سلطان حمد الدوسري": "Dali Sultan Hamad Al-Dosari", "ديم ثنيان خليف العنزي": "Deem Thunayan Khalif Al-Anazi", "ريم ممدوح بريت الشمري": "Reem Mamdouh Brett Al-Shammari", "ريم منصور ابراهيم الكنعاني": "Reem Mansour Ibrahim Al-Kanaani", "سحاب عبدالعزيز سعود الحربي": "Sahab Abdulaziz Saud Al-Harbi", "سحاب عبدالله فهاد البقمي": "Sahab Abdullah Fahad Al-Buqami", "سما ثنيان خليف العنزي": "Sama Thunayan Khalif Al-Anazi", "سما سطام هادي المطيري": "Sama Sattam Hadi Al-Mutairi", "شهد عبدالرحمن حمد العنزي": "Shahd Abdulrahman Hamad Al-Anazi", "شوق محمد حامد الشهري": "Shawq Mohammed Hamed Al-Shehri", "عائشه خالد بستان العنزي": "Aisha Khalid Bustan Al-Anazi", "غلا عمر محمد العنزي": "Ghala Omar Mohammed Al-Anazi", "فاطمة مشعل مفضي العنزي": "Fatimah Mishaal Mufadhi Al-Anazi", "فرح ناصر محمد العميم": "Farah Nasser Mohammed Al-Umaim", "هدى منصور حسين العنزي": "Huda Mansour Hussain Al-Anazi", "هنا وائل محمد عوض": "Hana Wael Mohammed Awad", "هيله حسام محمد صالح العيد": "Haila Hussam Mohammed Saleh Al-Eid", "وتين ثامر عبيد العنزي": "Watin Thamer Obaid Al-Anazi", "أسماء منصور محمد آل قريش": "Asmaa Mansour Mohammed Al Quraish", "ألين عماد فرحان العنزي": "Aleen Emad Farhan Al-Anazi", "العنود راشد ملفي الدوسري": "Alanoud Rashed Melfi Al-Dosari", "اوركيد خالد عبدالله الخميس": "Orchid Khalid Abdullah Al-Khamis", "ترف ناصر محمد سمران المطيري": "Taraf Nasser Mohammed Samran Al-Mutairi", "ريما محمد مطران الشمري": "Reema Mohammed Mutran Al-Shammari", "ريما مهنا عبدالرزاق العنزي": "Reema Muhanna Abdulrazzaq Al-Anazi", "ساره فيصل عبدالعزيز الغامدي": "Sarah Faisal Abdulaziz Al-Ghamdi", "سحاب محمد ضاحي العنزي": "Sahab Mohammed Dahi Al-Anazi", "سعاد إبراهيم سعد الداود": "Suad Ibrahim Saad Al-Dawood", "سمو ناصر عبدالله الاسمري": "Sumou Nasser Abdullah Al-Asmari", "شموخ عبدالعزيز سعود الحربي": "Shumoukh Abdulaziz Saud Al-Harbi", "فلوه ابراهيم خالد القوسي": "Falwa Ibrahim Khalid Al-Qawsi", "لدن احمد محمد وران العنزي": "Ladan Ahmed Mohammed Wuran Al-Anazi", "لين احمد هجاج محمد": "Leen Ahmed Hajjaj Mohammed", "نوف محمد سعود محمد الزيد": "Nouf Mohammed Saud Mohammed Al-Zaid", "الوتين سعيد محمد حامد الغامدي": "Alwatin Saeed Mohammed Hamed Al-Ghamdi", "ايلين عيسى ابراهيم فرحان": "Eileen Issa Ibrahim Farhan", "جود خلف علي العنزي": "Jood Khalaf Ali Al-Anazi", "جود مفلح حامد السلمي": "Jood Mufleh Hamed Al-Sulami", "حور تركي حمد الحازمي": "Hoor Turki Hamad Al-Hazmi", "حور عبدالله محمد الشهري": "Hoor Abdullah Mohammed Al-Shehri", "دانا محمد سارح العسيري": "Dana Mohammed Sareh Al-Asiri", "دانة حمود حمد الرشيدي": "Danah Hamoud Hamad Al-Rashidi", "دانه سليم حامد السرهيد": "Danah Saleem Hamed Al-Sarhid", "ديالا علي محمد الشهري": "Diala Ali Mohammed Al-Shehri", "رفا عبدالعزيز علي الالمعي": "Rafa Abdulaziz Ali Al-Alma'i", "عيدة عبدالله فهاد البقمي": "Eidah Abdullah Fahad Al-Buqami", "فرح حمود خليل حمود الحمزة": "Farah Hamoud Khalil Hamoud Al-Hamzah", "لمى بندر رواف العنزي": "Lama Bandar Rawaf Al-Anazi", "ملاذ محمود مضحي العنزي": "Malath Mahmoud Madhhi Al-Anazi", "وجد يوسف صالح ساير العنزي": "Wajd Yousef Saleh Sayer Al-Anazi", "الجوهرة نايف جهجاه الطيار": "Aljawharah Nayef Jahjah Al-Tayyar", "الريم فهد ناصر الصنيدح": "Alreem Fahad Nasser Al-Sunaidih", "الهنوف بندر مذكر الربوب الرويس": "Alhanouf Bandar Mathkar Al-Rabub Al-Ruwais", "ترف فهد عوض المطيري": "Taraf Fahad Awad Al-Mutairi", "حور راشد ملفي الدوسري": "Hoor Rashed Melfi Al-Dosari", "حور عبدالمجيد تركي العنزي": "Hoor Abdulmajeed Turki Al-Anazi", "دانه فيصل فداع شريم": "Danah Faisal Fada Shuraim", "زينة وائل محمد عوض": "Zeina Wael Mohammed Awad", "سارة وائل محمد الفالح": "Sarah Wael Mohammed Al-Falih", "كيان صالح عبدالله القرني": "Kayan Saleh Abdullah Al-Qarni", "لمار عيسى عبدالله المطيري": "Lamar Issa Abdullah Al-Mutairi", "مسك مبارك سلطان العتيبي": "Misk Mubarak Sultan Al-Otaibi", "منيرة جابر سعود العتيبي": "Munirah Jaber Saud Al-Otaibi", "الجوهره محمد عبدالعزيز العيد": "Aljawharah Mohammed Abdulaziz Al-Eid", "تسي هوا تشن": "Tsi Hawa Chen", "روبين صالح محمد الشهري": "Robin Saleh Mohammed Al-Shehri", "لمى احمد المعيلي": "Lama Ahmed Al-Muailey", "ليندا مهنا عبدالرزاق العنزي": "Linda Muhanna Abdulrazzaq Al-Anazi", "موضي إبراهيم سعد الداود": "Mouda Ibrahim Saad Al-Dawood", "منيرة عبدالله سالم اللحيدان": "Munirah Abdullah Salem Al-Luhaidan", "منيرة المقاطي": "Munirah Al-Muqati", "نوره عبدالله بن عبدالعزيز الهداب": "Noura Abdullah Bin Abdulaziz Al-Hudab", "الجوهره سامي سعد سفر الغامدي": "Aljawharah Sami Saad Safar Al-Ghamdi", "الماسة عبداللطيف صالح الصالح": "Al-Massah Abdullatif Saleh Al-Saleh", "داليا عماد فرحان العنزي": "Dalia Emad Farhan Al-Anazi", "دانه حمد سالم الدوسري": "Danah Hamad Salem Al-Dosari", "درة فهد ناصر الصنيدح": "Durrah Fahad Nasser Al-Sunaidih", "درر راقي عبدالله الراقي": "Durar Raqi Abdullah Al-Raqi", "ديم عبدالله محمد الشهري": "Deem Abdullah Mohammed Al-Shehri", "ريما فيصل معند العنزي": "Reema Faisal Maand Al-Anazi", "ريمان ناصر عبدالله الاسمري": "Reeman Nasser Abdullah Al-Asmari", "شيهانه سعد عبدالغني الشمراني": "Shihana Saad Abdulghani Al-Shamrani", "غنى منصور حسين العنزي": "Ghina Mansour Hussain Al-Anazi", "غزل عبداللطيف ربيع العنزي": "Ghazal Abdullatif Rabie Al-Anazi", "كادي صالح عبدالله القرني": "Kadi Saleh Abdullah Al-Qarni", "لانا مهنا عبدالرزاق العنزي": "Lana Muhanna Abdulrazzaq Al-Anazi", "ميلان عبدالمجيد تركي العنزي": "Milan Abdulmajeed Turki Al-Anazi", "وتين عبدالله صخيل الشمري": "Watin Abdullah Sukhail Al-Shammari", "تالا سهيل عبدالله الحديثي": "Tala Suhail Abdullah Al-Hadithi", "جود عبدالحكيم منصور الكامل": "Jood Abdulhakim Mansour Al-Kamel", "جودي مهنا سالم العنزي": "Judy Muhanna Salem Al-Anazi", "ريسان احمد العنزي": "Raisan Ahmed Al-Anazi", "سلمى وائل محمد عوض": "Salma Wael Mohammed Awad", "طرفة عبدالله سالم اللحيدان": "Tarfah Abdullah Salem Al-Luhaidan", "عالية عماد فرحان العنزي": "Alia Emad Farhan Al-Anazi", "غزل سعود برجس العنزي": "Ghazal Saud Bargas Al-Anazi", "ميهاف ناصر محمد العميم": "Mihaf Nasser Mohammed Al-Umaim", "العنود رياض احمد الفريح": "Alanoud Riyadh Ahmed Al-Fraih", "دانة فهد الحربي": "Danah Fahad Al-Harbi", "ريتال خالد حمدان العنزي": "Rital Khalid Hamdan Al-Anazi", "ريفال خالد حمدان العنزي": "Rival Khalid Hamdan Al-Anazi", "سدن خالد فرحة الغامدي": "Sadan Khalid Farha Al-Ghamdi", "شهد صالح محمد الشهري": "Shahd Saleh Mohammed Al-Shehri", "ضي عبدالله مضحي الشهري": "Dhay Abdullah Madhhi Al-Shehri", "كيان محمود بستان العنزي": "Kayan Mahmoud Bustan Al-Anazi", "لتين مفضي عوض العنزي": "Latin Mufadhi Awad Al-Anazi"};
+const OUT_TOK = {"بسمة": "Basma", "عماش": "Amash", "لي": "Lee", "تشي": "Chi", "تشانغ": "Zhang", "أريج": "Areej", "منصور": "Mansour", "حمود": "Hamoud", "العنزي": "Al-Anazi", "العنود": "Alanoud", "سلطان": "Sultan", "فراج": "Faraj", "السبيعي": "Al-Subaie", "معيذر": "Muaither", "عبدالله": "Abdullah", "القحطاني": "Al-Qahtani", "الهنوف": "Alhanouf", "مشاري": "Mishari", "حمد": "Hamad", "الدوسري": "Al-Dosari", "الين": "Aleen", "متعب": "Mutaib", "توق": "Touq", "خالد": "Khalid", "دانة": "Danah", "عبدالاله": "Abdulilah", "منور": "Munawwar", "السلمي": "Al-Sulami", "ماجد": "Majed", "مسك": "Misk", "صالح": "Saleh", "راشد": "Rashed", "ملاك": "Malak", "محمد": "Mohammed", "ضاحي": "Dahi", "ميار": "Mayar", "ندى": "Nada", "عمير": "Omair", "الشمري": "Al-Shammari", "هناي": "Hanai", "سعد": "Saad", "سلمان": "Salman", "اثير": "Atheer", "عبدالكريم": "Abdulkarim", "عويد": "Owaid", "المطيري": "Al-Mutairi", "الجوهرة": "Aljawharah", "فيصل": "Faisal", "عبدالعزيز": "Abdulaziz", "الغامدي": "Al-Ghamdi", "احمد": "Ahmed", "مسفر": "Musfer", "الغبيوي": "Al-Ghubaiwi", "جود": "Jood", "هجاج": "Hajjaj", "ريما": "Reema", "بندر": "Bandar", "رواف": "Rawaf", "غرام": "Gharam", "سامي": "Sami", "سفر": "Safar", "غزل": "Ghazal", "عمر": "Omar", "في": "Fay", "مضحي": "Madhhi", "الشهري": "Al-Shehri", "لانا": "Lana", "مشوح": "Mashouh", "مانع": "Mane", "لينا": "Lina", "طارق": "Tariq", "عقيل": "Aqeel", "الزهراني": "Al-Zahrani", "ميليا": "Milia", "طالل": "Talal", "ركيان": "Rukayan", "هنوف": "Hanouf", "ناصر": "Nasser", "حنين": "Haneen", "ربيع": "Rabie", "خزامى": "Khuzama", "عبدالرحمن": "Abdulrahman", "علي": "Ali", "الخطيب": "Al-Khatib", "دالي": "Dali", "ديم": "Deem", "ثنيان": "Thunayan", "خليف": "Khalif", "ريم": "Reem", "ممدوح": "Mamdouh", "بريت": "Brett", "ابراهيم": "Ibrahim", "الكنعاني": "Al-Kanaani", "سحاب": "Sahab", "سعود": "Saud", "الحربي": "Al-Harbi", "فهاد": "Fahad", "البقمي": "Al-Buqami", "سما": "Sama", "سطام": "Sattam", "هادي": "Hadi", "شهد": "Shahd", "شوق": "Shawq", "حامد": "Hamed", "عائشه": "Aisha", "بستان": "Bustan", "غلا": "Ghala", "فاطمة": "Fatimah", "مشعل": "Mishaal", "مفضي": "Mufadhi", "فرح": "Farah", "العميم": "Al-Umaim", "هدى": "Huda", "حسين": "Hussain", "هنا": "Hana", "وائل": "Wael", "عوض": "Awad", "هيله": "Haila", "حسام": "Hussam", "العيد": "Al-Eid", "وتين": "Watin", "ثامر": "Thamer", "عبيد": "Obaid", "أسماء": "Asmaa", "آل": "Al", "قريش": "Quraish", "ألين": "Aleen", "عماد": "Emad", "فرحان": "Farhan", "ملفي": "Melfi", "اوركيد": "Orchid", "الخميس": "Al-Khamis", "ترف": "Taraf", "سمران": "Samran", "مطران": "Mutran", "مهنا": "Muhanna", "عبدالرزاق": "Abdulrazzaq", "ساره": "Sarah", "سعاد": "Suad", "إبراهيم": "Ibrahim", "الداود": "Al-Dawood", "سمو": "Sumou", "الاسمري": "Al-Asmari", "شموخ": "Shumoukh", "فلوه": "Falwa", "القوسي": "Al-Qawsi", "لدن": "Ladan", "وران": "Wuran", "لين": "Leen", "نوف": "Nouf", "الزيد": "Al-Zaid", "الوتين": "Alwatin", "سعيد": "Saeed", "ايلين": "Eileen", "عيسى": "Issa", "خلف": "Khalaf", "مفلح": "Mufleh", "حور": "Hoor", "تركي": "Turki", "الحازمي": "Al-Hazmi", "دانا": "Dana", "سارح": "Sareh", "العسيري": "Al-Asiri", "الرشيدي": "Al-Rashidi", "دانه": "Danah", "سليم": "Saleem", "السرهيد": "Al-Sarhid", "ديالا": "Diala", "رفا": "Rafa", "الالمعي": "Al-Alma'i", "عيدة": "Eidah", "خليل": "Khalil", "الحمزة": "Al-Hamzah", "لمى": "Lama", "ملاذ": "Malath", "محمود": "Mahmoud", "وجد": "Wajd", "يوسف": "Yousef", "ساير": "Sayer", "نايف": "Nayef", "جهجاه": "Jahjah", "الطيار": "Al-Tayyar", "الريم": "Alreem", "فهد": "Fahad", "الصنيدح": "Al-Sunaidih", "مذكر": "Mathkar", "الربوب": "Al-Rabub", "الرويس": "Al-Ruwais", "عبدالمجيد": "Abdulmajeed", "فداع": "Fada", "شريم": "Shuraim", "زينة": "Zeina", "سارة": "Sarah", "الفالح": "Al-Falih", "كيان": "Kayan", "القرني": "Al-Qarni", "لمار": "Lamar", "مبارك": "Mubarak", "العتيبي": "Al-Otaibi", "منيرة": "Munirah", "جابر": "Jaber", "الجوهره": "Aljawharah", "تسي": "Tsi", "هوا": "Hawa", "تشن": "Chen", "روبين": "Robin", "المعيلي": "Al-Muailey", "ليندا": "Linda", "موضي": "Mouda", "سالم": "Salem", "اللحيدان": "Al-Luhaidan", "المقاطي": "Al-Muqati", "نوره": "Noura", "بن": "Bin", "الهداب": "Al-Hudab", "الماسة": "Al-Massah", "عبداللطيف": "Abdullatif", "الصالح": "Al-Saleh", "داليا": "Dalia", "درة": "Durrah", "درر": "Durar", "راقي": "Raqi", "الراقي": "Al-Raqi", "معند": "Maand", "ريمان": "Reeman", "شيهانه": "Shihana", "عبدالغني": "Abdulghani", "الشمراني": "Al-Shamrani", "غنى": "Ghina", "كادي": "Kadi", "ميلان": "Milan", "صخيل": "Sukhail", "تالا": "Tala", "سهيل": "Suhail", "الحديثي": "Al-Hadithi", "عبدالحكيم": "Abdulhakim", "الكامل": "Al-Kamel", "جودي": "Judy", "ريسان": "Raisan", "سلمى": "Salma", "طرفة": "Tarfah", "عالية": "Alia", "برجس": "Bargas", "ميهاف": "Mihaf", "رياض": "Riyadh", "الفريح": "Al-Fraih", "ريتال": "Rital", "حمدان": "Hamdan", "ريفال": "Rival", "سدن": "Sadan", "فرحة": "Farha", "ضي": "Dhay", "لتين": "Latin"};
+const AR2EN={'ا':'a','أ':'a','إ':'i','آ':'a','ب':'b','ت':'t','ث':'th','ج':'j','ح':'h','خ':'kh','د':'d','ذ':'th','ر':'r','ز':'z','س':'s','ش':'sh','ص':'s','ض':'d','ط':'t','ظ':'z','ع':'a','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','ة':'a','و':'o','ي':'i','ى':'a','ء':'','ئ':'e','ؤ':'o'};
+function translit(w){ let s=''; for(const ch of w) s+=(AR2EN[ch]!==undefined?AR2EN[ch]:(/[\u064B-\u0652\u0640]/.test(ch)?'':ch)); return s? s[0].toUpperCase()+s.slice(1):w; }
+function enName(n){ if(OUT_N2E[n]) return OUT_N2E[n]; return String(n).split(/\s+/).map(w=>OUT_TOK[w]||(/[\u0600-\u06FF]/.test(w)?translit(w):w)).join(' '); }
+const CLS_EN = {"الصف الأول الابتدائي":"Grade 1","الصف الثاني الابتدائي":"Grade 2","الصف الثالث الابتدائي":"Grade 3","الصف الرابع الابتدائي":"Grade 4","الصف الخامس الابتدائي":"Grade 5","الصف السادس الابتدائي":"Grade 6","الصف الأول المتوسط":"Grade 7","الصف الثاني المتوسط":"Grade 8","الصف الثالث المتوسط":"Grade 9","الصف الأول الثانوي":"Grade 10"};
+const CLS_COLORS = ['#E4572E','#F3A712','#29A383','#2E86DE','#8E44AD','#E84393','#16A085','#D35400','#34495E','#C0392B'];
+function clsColor(c){ const i=Object.keys(DATA.roster||{}).indexOf(c); return CLS_COLORS[(i<0?0:i)%CLS_COLORS.length]; }
+function clsEn(c){ return CLS_EN[c]||''; }
+function isPrimaryCls(c){ return /الابتدائي/.test(c); }
+const FREQ_MIN = 4;                       // كثيرات الغياب: ٤ أيام فأكثر (أي أكثر من ٣)
+const SCHOOL_AR = 'المدارس السعودية - الدبلوما الأمريكي', SCHOOL_EN = 'Saudia Schools - American Diploma';
+const MOTTO = 'حضورك .. يصنع الفرق لمستقبلك';
+function outDays(mk){ return DATA.days.filter(d=>monthKey(d.date)===mk).sort((a,b)=>new Date(a.date)-new Date(b.date)); }
+function monthEn(mk){ const [y,m]=mk.split('-'); return new Date(+y,+m-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'}); }
+function monthAr(mk){ const [y,m]=mk.split('-'); return new Date(+y,+m-1,1).toLocaleDateString('ar-SA-u-ca-gregory',{month:'long',year:'numeric'}); }
+function absCounts(days){
+  const map={};
+  days.forEach(day=>{ const seen=new Set(); day.entries.forEach(e=>{ const k=e.name+'|'+(e.cls||''); if(seen.has(k)) return; seen.add(k); if(!map[k]) map[k]={name:e.name,cls:e.cls,count:0}; map[k].count++; }); });
+  return Object.values(map);
+}
+function logoSrc(){ return document.getElementById('headerLogo').src; }
+function oel(html){ const d=document.createElement('div'); d.innerHTML=html.trim(); return d.firstElementChild; }
+function outStage(){ let s=document.getElementById('outStage'); if(!s){ s=document.createElement('div'); s.id='outStage'; document.body.appendChild(s);} return s; }
+function by(list){ const o={}; list.forEach(s=>{(o[s.cls]=o[s.cls]||[]).push(s.name)}); return o; }
+
+/* ---------- لوحة التميز ---------- */
+function boardSheet(stage, mk){
+  const days=outDays(mk), list=computeDisciplined(days), g=by(list);
+  const classes=Object.keys(DATA.roster).filter(c=> stage==='p'?isPrimaryCls(c):!isPrimaryCls(c));
+  const total=classes.reduce((n,c)=>n+(g[c]||[]).length,0);
+  const cards=classes.map(c=>{
+    const names=(g[c]||[]);
+    const body=names.length? names.map(n=>`<div class="bn"><b>${escapeHtml(n)}</b><i>${escapeHtml(enName(n))}</i></div>`).join('') : `<div class="bn none"><b>—</b></div>`;
+    return `<div class="bcard" style="--c:${clsColor(c)}"><div class="bch"><span>${escapeHtml(c)}</span><span class="en">${clsEn(c)} · ${names.length}</span></div><div class="bnames">${body}</div></div>`;
+  }).join('');
+  const el=oel(`<div class="osheet board ${stage==='p'?'bp':'bm'}">
+    <div class="btop"><img src="${logoSrc()}" alt=""><div class="bsch"><b>${SCHOOL_AR}</b><span>${SCHOOL_EN}</span></div></div>
+    <div class="bhead"><div class="stars">★ ★ ★</div><h1>لوحة التميز</h1><h2>Excellence Board</h2>
+      <p>الطالبات المنضبطات في الحضور — ${monthAr(mk)}<br><span>Perfect Attendance — ${monthEn(mk)}</span></p></div>
+    <div class="bgrid">${cards}</div>
+    <div class="bfoot"><div>الموجهة الطلابية: وجدان الوهيد<br><span>Counselor: Wejdan Alwheed</span></div><div class="mot">${MOTTO}<br><span>Your attendance shapes your future</span></div><div>مديرة المدرسة: سميحة الطويرقي<br><span>Principal: Samiha Al-Tuwairqi</span></div></div>
+  </div>`);
+  el._total=total; return el;
+}
+function fitBoard(el){
+  const grid=el.querySelector('.bgrid'); const cards=[...el.querySelectorAll('.bcard')];
+  const ok=()=> grid.scrollHeight<=grid.clientHeight+1 && cards.every(c=>c.scrollWidth<=c.clientWidth+1);
+  for(let fs=22; fs>=6; fs-=0.5){
+    for(const cols of [1,2]){
+      el.style.setProperty('--fs',fs+'px'); el.style.setProperty('--cols',cols);
+      if(ok()) return;
+    }
+  }
+}
+
+/* ---------- ورقة الملف الورقي ---------- */
+function fileSheet(mk){
+  const days=outDays(mk), list=computeDisciplined(days), g=by(list);
+  const classes=Object.keys(DATA.roster).filter(c=>(g[c]||[]).length);
+  const allCount=Object.values(DATA.roster).reduce((n,a)=>n+a.length,0);
+  const blocks=classes.map(c=>`<div class="fcls"><div class="fch" style="--c:${clsColor(c)}">${escapeHtml(c)} <span>(${g[c].length})</span></div><div class="fnames">${g[c].map((n,i)=>`<div>${i+1}. ${escapeHtml(n)}</div>`).join('')}</div></div>`).join('');
+  return oel(`<div class="osheet file">
+    <div class="fhead"><img src="${logoSrc()}" alt=""><div><b>${SCHOOL_AR}</b><span>الموجهة الطلابية</span></div></div><div class="frule"></div>
+    <h1>كشف الطالبات المنضبطات في الحضور</h1>
+    <div class="fsub">شهر ${monthAr(mk)} — الطالبات اللواتي لم يسجَّل عليهن أي غياب</div>
+    <div class="fstat"><span>عدد المنضبطات: <b>${list.length}</b></span><span>إجمالي الطالبات: <b>${allCount}</b></span></div>
+    <div class="fbody">${blocks||'<div class="fnone">لا يوجد طالبات منضبطات هذا الشهر</div>'}</div>
+    <div class="fsign"><div>الموجهة الطلابية<br><b>وجدان الوهيد</b><i></i></div><div>مديرة المدرسة<br><b>سميحة الطويرقي</b><i></i></div></div>
+    <div class="ffoot">${MOTTO}</div>
+  </div>`);
+}
+function fitFile(el){
+  const body=el.querySelector('.fbody');
+  for(let fs=13; fs>=6; fs-=0.5){ el.style.setProperty('--fs',fs+'px'); if(body.scrollHeight<=body.clientHeight+1) return; }
+}
+
+/* ---------- كثيرات الغياب ---------- */
+function freqSheets(mk){
+  const days=outDays(mk);
+  const order=Object.keys(DATA.roster);
+  const list=absCounts(days).filter(x=>x.count>=FREQ_MIN).sort((a,b)=>b.count-a.count||order.indexOf(a.cls)-order.indexOf(b.cls));
+  const PER=22, PAGE=PER*2, pages=Math.max(1,Math.ceil(list.length/PAGE));
+  const colr=n=> n>=8?'#F7B7B7':(n>=5?'#FFD7A6':'#FFF1BE');
+  const out=[];
+  for(let p=0;p<pages;p++){
+    const chunk=list.slice(p*PAGE,(p+1)*PAGE);
+    const tbl=(items,start)=>`<table class="ftb"><thead><tr><th style="width:30px">م</th><th>اسم الطالبة</th><th style="width:96px">الصف</th><th style="width:56px">عدد المرات</th></tr></thead><tbody>${items.map((x,i)=>`<tr style="background:${colr(x.count)}"><td class="c">${start+i+1}</td><td>${escapeHtml(x.name)}</td><td class="c">${escapeHtml((x.cls||'').replace('الصف ',''))}</td><td class="c"><b>${x.count}</b></td></tr>`).join('')}</tbody></table>`;
+    const a=chunk.slice(0,PER), b=chunk.slice(PER);
+    const last=p===pages-1;
+    out.push(oel(`<div class="osheet freq">
+      <div class="fhead"><img src="${logoSrc()}" alt=""><div><b>${SCHOOL_AR}</b><span>الموجهة الطلابية</span></div></div><div class="frule"></div>
+      <h1>أسماء الطالبات كثيرات الغياب</h1>
+      <div class="fsub">شهر ${monthAr(mk)} — من تجاوزن ٣ أيام غياب (${FREQ_MIN} أيام فأكثر)</div>
+      <div class="legend"><span style="background:#FFF1BE">${FREQ_MIN} أيام</span><span style="background:#FFD7A6">٥ – ٧ أيام</span><span style="background:#F7B7B7">٨ أيام فأكثر</span></div>
+      ${list.length? `<div class="ftwo"><div>${tbl(a,p*PAGE)}</div><div>${b.length?tbl(b,p*PAGE+PER):''}</div></div>` : '<div class="fnone">لا يوجد طالبات كثيرات الغياب هذا الشهر</div>'}
+      ${last?`<div class="ftotal">العدد الإجمالي: <b>${list.length}</b> طالبة</div><div class="fsign"><div>الموجهة الطلابية<br><b>وجدان الوهيد</b><i></i></div><div>مديرة المدرسة<br><b>سميحة الطويرقي</b><i></i></div></div>`:''}
+      <div class="ffoot">${MOTTO}${pages>1?` — صفحة ${p+1} من ${pages}`:''}</div>
+    </div>`));
+  }
+  return out;
+}
+
+/* ---------- التصدير PDF ---------- */
+function outToast(msg){ let t=document.getElementById('outToast'); if(!t){ t=document.createElement('div'); t.id='outToast'; document.body.appendChild(t);} t.textContent=msg; t.style.display=msg?'block':'none'; }
+async function outExportPdf(kind, mk, stageKey){
+  if(!window.html2canvas||!window.jspdf){ alert('أداة PDF لم تُحمّل، تأكدي من الإنترنت ثم حاولي مرة ثانية.'); return; }
+  const days=outDays(mk); if(!days.length){ alert('لا توجد أيام مسجلة بهذا الشهر.'); return; }
+  closeOut();
+  const st=outStage(); st.innerHTML=''; st.style.display='block'; outToast('جاري تجهيز الملف…');
+  try{
+    try{ await document.fonts.ready; }catch(e){}
+    let sheets=[], name='';
+    if(kind==='board'){ const s=boardSheet(stageKey,mk); sheets=[s]; name=(stageKey==='p'?'لوحة التميز - ابتدائي ':'لوحة التميز - متوسط وثانوي ')+mk; }
+    else if(kind==='file'){ sheets=[fileSheet(mk)]; name='ورقة المنضبطات للملف '+mk; }
+    else { sheets=freqSheets(mk); name='كثيرات الغياب '+mk; }
+    sheets.forEach(s=>st.appendChild(s));
+    await new Promise(r=>setTimeout(r,120));
+    if(kind==='board') fitBoard(sheets[0]); else if(kind==='file') fitFile(sheets[0]);
+    sheets.forEach((s,i)=>{ s.style.display=i===0?'':'none'; });
+    const pdf=new window.jspdf.jsPDF({unit:'mm',format:'a4'});
+    for(let i=0;i<sheets.length;i++){
+      sheets.forEach((s,k)=>{ s.style.display=k===i?'':'none'; });
+      window.scrollTo(0,0); await new Promise(r=>setTimeout(r,80));
+      const cv=await html2canvas(sheets[i],{scale:1.8,backgroundColor:'#ffffff',width:794,height:1123,windowWidth:794,x:0,y:0,scrollX:0,scrollY:0,useCORS:true});
+      if(i) pdf.addPage();
+      pdf.addImage(cv.toDataURL('image/jpeg',0.9),'JPEG',0,0,210,297);
+      cv.width=0; cv.height=0;
+      outToast('جاري تجهيز الملف… صفحة '+(i+1)+' من '+sheets.length);
+    }
+    const blob=pdf.output('blob'); await outDeliver(blob, name+'.pdf');
+  }catch(e){ console.error(e); alert('تعذّر تجهيز الملف، حاولي مرة ثانية.'); }
+  finally{ st.style.display='none'; st.innerHTML=''; outToast(''); }
+}
+async function outDeliver(blob, name){
+  let shared=false;
+  try{
+    const file=new File([blob],name,{type:blob.type});
+    if(navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:name}); shared=true; }
+  }catch(e){ if(e&&e.name==='AbortError') shared=true; }
+  if(!shared){ const url=URL.createObjectURL(blob), a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),60000); }
+}
+
+/* ---------- فيديو المنضبطات ---------- */
+async function outMakeVideo(mk){
+  const days=outDays(mk); if(!days.length){ alert('لا توجد أيام مسجلة بهذا الشهر.'); return; }
+  if(!window.MediaRecorder || !HTMLCanvasElement.prototype.captureStream){ alert('المتصفح ما يدعم تسجيل الفيديو. جربي سفاري أو كروم حديث.'); return; }
+  closeOut();
+  const list=computeDisciplined(days), g=by(list);
+  const classes=Object.keys(DATA.roster).filter(c=>(g[c]||[]).length);
+  if(!list.length){ alert('لا يوجد منضبطات هذا الشهر.'); return; }
+  try{ await document.fonts.load('900 60px Tajawal'); await document.fonts.load('500 40px Tajawal'); }catch(e){}
+  const W=1080,H=1920, cv=document.createElement('canvas'); cv.width=W; cv.height=H; const ctx=cv.getContext('2d');
+  const logo=new Image(); await new Promise(r=>{ logo.onload=r; logo.onerror=r; logo.src=logoSrc(); });
+  // scenes
+  const PER_SLIDE=8, scenes=[{t:'intro',d:4}];
+  const parts=[]; classes.forEach(c=>{ const n=g[c]; for(let i=0;i<n.length;i+=PER_SLIDE) parts.push({cls:c,names:n.slice(i,i+PER_SLIDE),idx:i,total:n.length}); });
+  const mkd=(n,k)=>(0.8+n*0.35+1.3)*k;
+  const base=parts.reduce((a,p)=>a+mkd(p.names.length,1),0), K=Math.max(0.55,Math.min(1,50/base));
+  parts.forEach(p=>scenes.push({t:'cls',cls:p.cls,names:p.names,idx:p.idx,total:p.total,lead:0.8*K,stag:0.35*K,d:mkd(p.names.length,K)}));
+  scenes.push({t:'outro',d:5});
+  const total=scenes.reduce((a,s)=>a+s.d,0);
+  const FONT='Tajawal, Arial, sans-serif';
+  const ease=x=>x<0?0:(x>1?1:1-Math.pow(1-x,3));
+  function rr(x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+  function txt(s,x,y,size,color,weight,alpha,dir){ ctx.save(); ctx.globalAlpha=alpha==null?1:alpha; ctx.direction=dir||'rtl'; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillStyle=color; ctx.font=(weight||700)+' '+size+'px '+FONT; ctx.fillText(s,x,y); ctx.restore(); }
+  function fitTxt(s,x,y,maxW,size,color,weight,alpha,dir){ ctx.save(); ctx.font=(weight||700)+' '+size+'px '+FONT; let sz=size; while(ctx.measureText(s).width>maxW && sz>20){ sz-=2; ctx.font=(weight||700)+' '+sz+'px '+FONT; } ctx.restore(); txt(s,x,y,sz,color,weight,alpha,dir); }
+  function logoBox(x,y,h,alpha){ if(!logo.naturalWidth) return; const w=h*logo.naturalWidth/logo.naturalHeight; ctx.save(); ctx.globalAlpha=alpha==null?1:alpha; ctx.fillStyle='#fff'; rr(x-w/2-22,y-h/2-14,w+44,h+28,26); ctx.fill(); ctx.drawImage(logo,x-w/2,y-h/2,w,h); ctx.restore(); }
+  function bg(c1,c2,t){ const gr=ctx.createLinearGradient(0,0,W,H); gr.addColorStop(0,c1); gr.addColorStop(1,c2); ctx.fillStyle=gr; ctx.fillRect(0,0,W,H);
+    ctx.save(); ctx.globalAlpha=.12; ctx.fillStyle='#fff'; for(let i=0;i<14;i++){ const x=(i*173+t*40*(1+i%3))%W, y=(i*311+t*55*(1+i%2))%H; ctx.beginPath(); ctx.arc(x,y,12+(i%4)*9,0,7); ctx.fill(); } ctx.restore(); }
+  function star(x,y,r,rot){ ctx.beginPath(); for(let i=0;i<10;i++){ const a=rot+i*Math.PI/5-Math.PI/2, rad=i%2?r*.45:r; ctx.lineTo(x+Math.cos(a)*rad,y+Math.sin(a)*rad);} ctx.closePath(); ctx.fill(); }
+  const mAr=monthAr(mk), mEn=monthEn(mk);
+  function draw(T){
+    let acc=0, sc=scenes[scenes.length-1], lt=0;
+    for(const s of scenes){ if(T<acc+s.d){ sc=s; lt=T-acc; break; } acc+=s.d; lt=T-acc; }
+    const a=ease(lt/0.6), outA=1-ease((lt-(sc.d-0.5))/0.5);
+    if(sc.t==='intro'){
+      bg('#1F4E42','#2F8F7A',T); logoBox(W/2,330,170,a);
+      txt(SCHOOL_AR,W/2,520,44,'#fff',700,a); txt(SCHOOL_EN,W/2,580,34,'#CFE9E1',500,a,'ltr');
+      ctx.save(); ctx.fillStyle='#F3C24F'; ctx.globalAlpha=a; star(W/2,860,150,lt*0.6); ctx.restore();
+      txt('المنضبطات في الحضور',W/2,1150,96,'#fff',900,ease((lt-.3)/.6));
+      txt('Perfect Attendance Stars',W/2,1270,66,'#F3C24F',700,ease((lt-.5)/.6),'ltr');
+      txt(mAr,W/2,1470,58,'#fff',700,ease((lt-.8)/.6)); txt(mEn,W/2,1550,48,'#CFE9E1',500,ease((lt-.8)/.6),'ltr');
+      txt(MOTTO,W/2,1740,40,'#CFE9E1',500,ease((lt-1.1)/.6));
+    } else if(sc.t==='cls'){
+      const col=clsColor(sc.cls); bg(col,'#1b1b2f',T);
+      ctx.save(); ctx.globalAlpha=outA; 
+      txt('★  المنضبطات في الحضور  ★',W/2,150,44,'#fff',700,.9);
+      fitTxt(sc.cls,W/2,300,940,92,'#fff',900,ease(lt/.5));
+      txt(clsEn(sc.cls)+(sc.total>PER_SLIDE?'  ·  '+(sc.idx+1)+'-'+(sc.idx+sc.names.length)+' / '+sc.total:'  ·  '+sc.total+' students'),W/2,400,48,'#FFE9A8',700,ease(lt/.5),'ltr');
+      ctx.restore();
+      const top=520, hh=1200/PER_SLIDE; 
+      sc.names.forEach((n,i)=>{
+        const st=sc.lead+i*sc.stag, p=ease((lt-st)/Math.max(0.25,sc.stag*1.2)); if(p<=0) return;
+        const y=top+i*hh+hh/2, dx=(1-p)*160;
+        ctx.save(); ctx.globalAlpha=p*outA; ctx.fillStyle='rgba(255,255,255,.96)'; rr(70+dx,y-hh/2+10,W-140,hh-20,34); ctx.fill();
+        ctx.fillStyle=col; rr(W-70-18+dx,y-hh/2+10,18,hh-20,9); ctx.fill(); ctx.restore();
+        ctx.save(); ctx.translate(dx,0); fitTxt(n,W/2,y-16,840,50,'#1d1d1d',900,p*outA); fitTxt(enName(n),W/2,y+38,840,34,'#555',500,p*outA,'ltr'); ctx.restore();
+      });
+    } else {
+      bg('#1F4E42','#2F8F7A',T); logoBox(W/2,300,170,a);
+      txt('نفخر بكنّ',W/2,620,120,'#F3C24F',900,ease(lt/.6)); txt('We are proud of you',W/2,740,64,'#fff',700,ease((lt-.3)/.6),'ltr');
+      txt('استمرّي في الانضباط .. فالحضور بداية التميّز',W/2,930,46,'#fff',500,ease((lt-.6)/.6));
+      txt('Keep it up — attendance is the start of excellence',W/2,1010,36,'#CFE9E1',500,ease((lt-.8)/.6),'ltr');
+      ctx.save(); ctx.fillStyle='rgba(255,255,255,.14)'; rr(90,1200,W-180,380,40); ctx.fill(); ctx.restore();
+      txt('الموجهة الطلابية: وجدان الوهيد',W/2,1290,50,'#fff',700,ease((lt-1)/.6)); txt('Student Counselor: Wejdan Alwheed',W/2,1355,36,'#CFE9E1',500,ease((lt-1)/.6),'ltr');
+      txt('مديرة المدرسة: سميحة الطويرقي',W/2,1465,50,'#fff',700,ease((lt-1.3)/.6)); txt('Principal: Samiha Al-Tuwairqi',W/2,1530,36,'#CFE9E1',500,ease((lt-1.3)/.6),'ltr');
+      txt(SCHOOL_AR,W/2,1740,38,'#F3C24F',700,ease((lt-1.6)/.6));
+    }
+  }
+  // recording
+  const stream=cv.captureStream(30);
+  const types=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'];
+  const mime=types.find(t=>MediaRecorder.isTypeSupported(t))||'';
+  const rec=new MediaRecorder(stream, mime?{mimeType:mime,videoBitsPerSecond:6000000}:{});
+  const chunks=[]; rec.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data); };
+  const done=new Promise(r=>{ rec.onstop=r; });
+  draw(0); rec.start(500);
+  outToast('جاري تسجيل الفيديو… لا تغلقي الشاشة 0%');
+  const t0=performance.now();
+  await new Promise(res=>{ (function loop(){ const T=(performance.now()-t0)/1000; if(T>=total){ draw(total-0.001); res(); return; } draw(T); outToast('جاري تسجيل الفيديو… لا تغلقي الشاشة '+Math.round(T/total*100)+'%'); requestAnimationFrame(loop); })(); });
+  await new Promise(r=>setTimeout(r,300));
+  rec.stop(); await done;
+  outToast('');
+  const type=(rec.mimeType||mime||'video/webm').split(';')[0];
+  const ext=type.includes('mp4')?'mp4':'webm';
+  await outDeliver(new Blob(chunks,{type}), 'فيديو المنضبطات '+mk+'.'+ext);
+}
+
+/* ---------- النافذة ---------- */
+function openOut(mk){
+  const days=outDays(mk);
+  const dis=computeDisciplined(days).length, fr=absCounts(days).filter(x=>x.count>=FREQ_MIN).length;
+  let m=document.getElementById('outModal');
+  if(!m){ m=document.createElement('div'); m.id='outModal'; document.body.appendChild(m); }
+  m.innerHTML=`<div class="om-box"><div class="om-h"><b>🎨 مخرجات نهاية الشهر — ${monthAr(mk)}</b><button onclick="closeOut()">✕</button></div>
+    <div class="om-info">منضبطات: <b>${dis}</b> &nbsp;|&nbsp; كثيرات الغياب (${FREQ_MIN}+ أيام): <b>${fr}</b></div>
+    <button class="om-b" onclick="outExportPdf('board','${mk}','p')">🏆 لوحة التميز — ابتدائي <small>PDF · عربي + English</small></button>
+    <button class="om-b" onclick="outExportPdf('board','${mk}','m')">🏆 لوحة التميز — متوسط وثانوي <small>PDF · عربي + English</small></button>
+    <button class="om-b" onclick="outExportPdf('file','${mk}')">📄 ورقة واحدة للملف الورقي <small>كل المنضبطات PDF</small></button>
+    <button class="om-b" onclick="outExportPdf('freq','${mk}')">⚠️ كثيرات الغياب (أكثر من ٣ أيام) <small>PDF</small></button>
+    <button class="om-b" onclick="outMakeVideo('${mk}')">🎬 فيديو المنضبطات <small>سناب · عربي + English · نصف دقيقة تقريبًا</small></button>
+  </div>`;
+  m.style.display='flex';
+}
+function closeOut(){ const m=document.getElementById('outModal'); if(m) m.style.display='none'; }
 
 /* ---------------- Init ---------------- */
 loadData();

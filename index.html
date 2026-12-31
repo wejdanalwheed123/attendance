@@ -124,30 +124,30 @@
   .osheet{width:794px;height:1123px;position:relative;overflow:hidden;box-sizing:border-box;direction:rtl;font-family:'Tajawal',sans-serif;display:flex;flex-direction:column;--fs:13px;--cols:1}
   .board{padding:34px 36px 26px}
   .bp{background:linear-gradient(160deg,#FFF3D6,#E3F3FF 60%,#FDE7F0);color:#222}
-  .bm{background:linear-gradient(160deg,#0C1733,#1B2E63);color:#fff}
+  .bm{background:linear-gradient(160deg,#FFFBEF,#EAF2FB 60%,#F3EEFB);color:#222}
   .btop{display:flex;align-items:center;justify-content:space-between;gap:12px}
   .btop img{height:58px;background:#fff;border-radius:10px;padding:4px}
   .bsch{text-align:right} .bsch b{display:block;font-size:15px} .bsch span{font-size:11px;opacity:.8;direction:ltr;display:block;text-align:right}
   .bhead{text-align:center;margin:10px 0 14px}
-  .stars{letter-spacing:8px;font-size:20px;color:#F3A712}
+  .stars{letter-spacing:8px;font-size:20px;color:#E0A31A}
   .bhead h1{margin:0;font-size:50px;font-weight:900;line-height:1.15}
-  .bp h1{color:#E4572E} .bm h1{color:#E7C873}
+  .bp h1{color:#E4572E} .bm h1{color:#1F4E79}
   .bhead h2{margin:2px 0 6px;font-size:24px;font-weight:700;direction:ltr;opacity:.85}
   .bhead p{margin:0;font-size:15px;font-weight:700} .bhead p span{font-size:12px;font-weight:500;direction:ltr;display:inline-block;opacity:.85}
   .bgrid{flex:1;min-height:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:max-content;gap:12px;align-content:start}
   .bcard{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.08);align-self:start}
-  .bm .bcard{background:rgba(255,255,255,.07);border:1px solid rgba(231,200,115,.5);box-shadow:none}
-  .bch{background:var(--c);color:#fff;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:calc(var(--fs)*1.1);gap:6px}
+  .bm .bcard{border:1px solid #cfd8e3}
+  .bch{background:var(--t);color:#222;border-right:6px solid var(--c);padding:7px 12px;display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:calc(var(--fs)*1.1);gap:6px}
   .bch .en{font-size:calc(var(--fs)*.85);font-weight:700;direction:ltr;white-space:nowrap}
   .bnames{padding:8px 12px;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:14px;align-content:start}
   .bn{margin-bottom:calc(var(--fs)*.45);min-width:0}
   .bn b{display:block;font-size:var(--fs);font-weight:800;color:#222}
   .bn i{display:block;font-style:normal;font-size:calc(var(--fs)*.78);color:#666;direction:ltr;text-align:right}
   .bn.none{text-align:center;color:#999}
-  .bm .bn b{color:#fff} .bm .bn i{color:#E7C873}
+  .bm .bn i{color:#555}
   .bfoot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px;padding-top:8px;border-top:2px solid rgba(128,128,128,.35);font-size:11.5px;font-weight:700;text-align:center;gap:8px}
   .bfoot span{font-size:9.5px;font-weight:500;direction:ltr;display:inline-block;opacity:.8}
-  .bfoot .mot{color:#E4572E;font-size:13px} .bm .bfoot .mot{color:#E7C873}
+  .bfoot .mot{color:#E4572E;font-size:13px} .bm .bfoot .mot{color:#1F4E79}
   .file,.freq{padding:34px 44px 24px;background:#fff;color:#1d2a24}
   .fhead{display:flex;align-items:center;gap:14px} .fhead img{height:60px} .fhead b{display:block;font-size:17px;color:#1F4E42} .fhead span{font-size:12px;color:#666}
   .frule{height:3px;background:linear-gradient(90deg,#1F4E42,#C98A3B);margin:8px 0 14px}
@@ -156,14 +156,14 @@
   .fstat{display:flex;justify-content:center;gap:24px;font-size:13px;margin-bottom:10px} .fstat span{background:#EEF4F1;border-radius:999px;padding:4px 14px}
   .fbody{flex:1;min-height:0;overflow:hidden}
   .fcls{margin-bottom:calc(var(--fs)*.6)}
-  .fch{background:var(--c);color:#fff;font-weight:800;font-size:calc(var(--fs)*1.05);padding:3px 10px;border-radius:6px}
+  .fch{background:var(--t);color:#222;border-right:6px solid var(--c);font-weight:800;font-size:calc(var(--fs)*1.05);padding:3px 10px;border-radius:6px}
   .fnames{display:grid;grid-template-columns:repeat(3,1fr);gap:1px 12px;font-size:var(--fs);padding:4px 6px;line-height:1.55}
   .fsign{display:flex;justify-content:space-around;margin-top:14px;text-align:center;font-size:13px} .fsign i{display:block;width:150px;border-bottom:1.5px solid #555;margin:30px auto 0}
   .ffoot{text-align:center;margin-top:12px;padding-top:8px;border-top:2px solid #1F4E42;font-size:13px;font-weight:700;color:#1F4E42}
   .fnone{text-align:center;padding:60px 0;font-size:20px;color:#777;flex:1}
   .legend{display:flex;justify-content:center;gap:10px;font-size:12px;margin-bottom:10px} .legend span{padding:3px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.1)}
   .ftwo{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;min-height:0;align-items:start;align-content:start}
-  .ftb{width:100%;border-collapse:collapse;font-size:11.5px} .ftb th{background:#1F4E42;color:#fff;padding:6px 4px;font-size:11px} .ftb td{border:1px solid #d9d9d9;padding:3px 6px;height:26px} .ftb td.c{text-align:center}
+  .ftb{width:100%;border-collapse:collapse;font-size:11.5px} .ftb th{background:#DCEBE4;color:#1d2a24;padding:6px 4px;font-size:11px} .ftb td{border:1px solid #d9d9d9;padding:3px 6px;height:26px} .ftb td.c{text-align:center}
   .ftotal{text-align:center;font-size:15px;margin-top:8px}
   @media print{#outStage,#outModal,#outToast{display:none !important}}
 </style>
@@ -852,6 +852,7 @@ function translit(w){ let s=''; for(const ch of w) s+=(AR2EN[ch]!==undefined?AR2
 function enName(n){ if(OUT_N2E[n]) return OUT_N2E[n]; return String(n).split(/\s+/).map(w=>OUT_TOK[w]||(/[\u0600-\u06FF]/.test(w)?translit(w):w)).join(' '); }
 const CLS_EN = {"الصف الأول الابتدائي":"Grade 1","الصف الثاني الابتدائي":"Grade 2","الصف الثالث الابتدائي":"Grade 3","الصف الرابع الابتدائي":"Grade 4","الصف الخامس الابتدائي":"Grade 5","الصف السادس الابتدائي":"Grade 6","الصف الأول المتوسط":"Grade 7","الصف الثاني المتوسط":"Grade 8","الصف الثالث المتوسط":"Grade 9","الصف الأول الثانوي":"Grade 10"};
 const CLS_COLORS = ['#E4572E','#F3A712','#29A383','#2E86DE','#8E44AD','#E84393','#16A085','#D35400','#34495E','#C0392B'];
+function clsTint(c){ const h=clsColor(c).replace('#',''); const m=v=>Math.round(parseInt(v,16)*0.18+255*0.82).toString(16).padStart(2,'0'); return '#'+m(h.slice(0,2))+m(h.slice(2,4))+m(h.slice(4,6)); }
 function clsColor(c){ const i=Object.keys(DATA.roster||{}).indexOf(c); return CLS_COLORS[(i<0?0:i)%CLS_COLORS.length]; }
 function clsEn(c){ return CLS_EN[c]||''; }
 function isPrimaryCls(c){ return /الابتدائي/.test(c); }
@@ -879,7 +880,7 @@ function boardSheet(stage, mk){
   const cards=classes.map(c=>{
     const names=(g[c]||[]);
     const body=names.length? names.map(n=>`<div class="bn"><b>${escapeHtml(n)}</b><i>${escapeHtml(enName(n))}</i></div>`).join('') : `<div class="bn none"><b>—</b></div>`;
-    return `<div class="bcard" style="--c:${clsColor(c)}"><div class="bch"><span>${escapeHtml(c)}</span><span class="en">${clsEn(c)} · ${names.length}</span></div><div class="bnames">${body}</div></div>`;
+    return `<div class="bcard" style="--c:${clsColor(c)};--t:${clsTint(c)}"><div class="bch"><span>${escapeHtml(c)}</span><span class="en">${clsEn(c)} · ${names.length}</span></div><div class="bnames">${body}</div></div>`;
   }).join('');
   const el=oel(`<div class="osheet board ${stage==='p'?'bp':'bm'}">
     <div class="btop"><img src="${logoSrc()}" alt=""><div class="bsch"><b>${SCHOOL_AR}</b><span>${SCHOOL_EN}</span></div></div>
@@ -906,7 +907,7 @@ function fileSheet(mk){
   const days=outDays(mk), list=computeDisciplined(days), g=by(list);
   const classes=Object.keys(DATA.roster).filter(c=>(g[c]||[]).length);
   const allCount=Object.values(DATA.roster).reduce((n,a)=>n+a.length,0);
-  const blocks=classes.map(c=>`<div class="fcls"><div class="fch" style="--c:${clsColor(c)}">${escapeHtml(c)} <span>(${g[c].length})</span></div><div class="fnames">${g[c].map((n,i)=>`<div>${i+1}. ${escapeHtml(n)}</div>`).join('')}</div></div>`).join('');
+  const blocks=classes.map(c=>`<div class="fcls"><div class="fch" style="--c:${clsColor(c)};--t:${clsTint(c)}">${escapeHtml(c)} <span>(${g[c].length})</span></div><div class="fnames">${g[c].map((n,i)=>`<div>${i+1}. ${escapeHtml(n)}</div>`).join('')}</div></div>`).join('');
   return oel(`<div class="osheet file">
     <div class="fhead"><img src="${logoSrc()}" alt=""><div><b>${SCHOOL_AR}</b><span>الموجهة الطلابية</span></div></div><div class="frule"></div>
     <h1>كشف الطالبات المنضبطات في الحضور</h1>
@@ -939,7 +940,7 @@ function freqSheets(mk){
       <div class="fhead"><img src="${logoSrc()}" alt=""><div><b>${SCHOOL_AR}</b><span>الموجهة الطلابية</span></div></div><div class="frule"></div>
       <h1>أسماء الطالبات كثيرات الغياب</h1>
       <div class="fsub">شهر ${monthAr(mk)} — من تجاوزن ٣ أيام غياب (${FREQ_MIN} أيام فأكثر)</div>
-      <div class="legend"><span style="background:#FFF1BE">${FREQ_MIN} أيام</span><span style="background:#FFD7A6">٥ – ٧ أيام</span><span style="background:#F7B7B7">٨ أيام فأكثر</span></div>
+      <div class="legend"><span style="background:#FFF1BE">${FREQ_MIN} أيام</span><span style="background:#FFD7A6">٥ – ٧ أيام</span><span style="background:#FAD4D4">٨ أيام فأكثر</span></div>
       ${list.length? `<div class="ftwo"><div>${tbl(a,p*PAGE)}</div><div>${b.length?tbl(b,p*PAGE+PER):''}</div></div>` : '<div class="fnone">لا يوجد طالبات كثيرات الغياب هذا الشهر</div>'}
       ${last?`<div class="ftotal">العدد الإجمالي: <b>${list.length}</b> طالبة</div><div class="fsign"><div>الموجهة الطلابية<br><b>وجدان الوهيد</b><i></i></div><div>مديرة المدرسة<br><b>سميحة الطويرقي</b><i></i></div></div>`:''}
       <div class="ffoot">${MOTTO}${pages>1?` — صفحة ${p+1} من ${pages}`:''}</div>

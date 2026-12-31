@@ -181,6 +181,7 @@
       </div>
     </div>
     <div class="top-actions">
+      <button onclick="pullFromHudoor()" style="background:#1e7a4f;color:#fff">🔄 سحب الغياب من موقع الحضور</button>
       <button onclick="exportBackup()">⬇️ تصدير نسخة احتياطية</button>
       <button onclick="document.getElementById('importFile').click()">⬆️ استيراد (استبدال كامل)</button>
       <input type="file" id="importFile" accept="application/json" style="display:none;" onchange="importBackup(this.files)">
@@ -215,6 +216,8 @@
 </div>
 
 <div id="printAllContainer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/10.12.2/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/10.12.2/firebase-firestore-compat.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 
@@ -1088,6 +1091,44 @@ function openOut(mk){
   m.style.display='flex';
 }
 function closeOut(){ const m=document.getElementById('outModal'); if(m) m.style.display='none'; }
+
+
+/* ---------------- سحب الغياب من موقع الحضور (إضافة فقط، لا يحذف شيئاً) ---------------- */
+async function pullFromHudoor(){
+  if(!window.firebase){ alert('تعذر الاتصال، تأكدي من الإنترنت'); return; }
+  try{
+    try{ saveData(); localStorage.setItem(STORE_KEY+'-before-pull', JSON.stringify(DATA)); }catch(e){}
+    const app = firebase.apps.length? firebase.app() : firebase.initializeApp({apiKey:"AIzaSyBMvigdfhcb0f9ng25MFT30-TgBUvMa5wc",authDomain:"claseera.firebaseapp.com",projectId:"claseera",storageBucket:"claseera.firebasestorage.app",messagingSenderId:"922572919373",appId:"1:922572919373:web:fec359e7537d32774a0204"});
+    const db = firebase.firestore();
+    const rs = await db.doc('app/roster').get();
+    const hc = (rs.exists && rs.data().classes) ? rs.data().classes : null;
+    const keys = Object.keys(DATA.roster||DEFAULT_ROSTER);
+    if(!hc){ alert('ما لقيت قوائم الفصول في موقع الحضور'); return; }
+    const snap = await db.collection('hudoori_days').get();
+    let addedDays=0, addedNames=0, seenDays=0;
+    snap.forEach(doc=>{
+      const d=doc.data(), date=d.date||doc.id; if(!date) return;
+      const absEntries=[]; let any=false;
+      hc.forEach((c,idx)=>{
+        const x=d[c.id]; if(!x||!x.rec) return; any=true;
+        const cls=keys[idx]; if(!cls) return;
+        (c.students||[]).forEach(n0=>{
+          if(x.p && x.p[n0]) return;
+          const n=NAME_FIXES[n0]||n0;
+          if(['الريم فهد ناصر الصنيدح','درة فهد ناصر الصنيدح'].includes(n)) return;
+          absEntries.push({name:n,cls});
+        });
+      });
+      if(!any) return; seenDays++;
+      let day=DATA.days.find(z=>z.date===date);
+      if(!day){ day={id:uid(),date,entries:[]}; DATA.days.push(day); addedDays++; }
+      const have=new Set(day.entries.map(e=>e.name+'|'+(e.cls||'')));
+      absEntries.forEach(e=>{ if(!have.has(e.name+'|'+e.cls)){ day.entries.push({id:uid(),name:e.name,cls:e.cls}); addedNames++; } });
+    });
+    saveData(); render();
+    alert('تم ✅\nأيام مسحوبة: '+seenDays+'\nأيام جديدة: '+addedDays+'\nأسماء غياب مضافة: '+addedNames+'\n(لم يُحذف أي شيء من بياناتك)');
+  }catch(e){ console.error(e); alert('تعذر السحب: '+(e&&e.code==='permission-denied'?'الصلاحية مرفوضة':'تأكدي من الإنترنت')); }
+}
 
 /* ---------------- Init ---------------- */
 loadData();
